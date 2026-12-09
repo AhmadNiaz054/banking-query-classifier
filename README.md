@@ -30,8 +30,5 @@ NLP semester project: classifies customer banking queries into 6 intents and ser
 - `confusion_matrix.png`, `class_distribution.png`, `evaluation_results.txt`: evaluation results
 - `requirements.txt`: dependencies
 
-## Run locally
-```
-pip install -r requirements.txt
-streamlit run app.py
+
 ```
