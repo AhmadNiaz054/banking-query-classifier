@@ -2,8 +2,7 @@
 
 NLP semester project: classifies customer banking queries into 6 intents and serves predictions through a Streamlit web app.
 
-**Live app:** (paste your Streamlit link here)
-**GitHub repository:** (paste your repository link here)
+**Live app:** https://banking-query-classifier-ejm8x7l8wqc5ucweyj5q6w.streamlit.app/
 
 ## Dataset
 - Subset of BANKING77, Casanueva et al. (2020), "Efficient Intent Detection with Dual Sentence Encoders".
