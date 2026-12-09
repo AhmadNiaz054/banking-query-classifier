@@ -1,0 +1,19 @@
+                         Accuracy  Precision (weighted)  Recall (weighted)  F1-score (weighted)
+Model                                                                                          
+Multinomial Naive Bayes    0.9721                0.9733             0.9721               0.9720
+Logistic Regression        0.9814                0.9816             0.9814               0.9814
+
+Best model: Logistic Regression
+
+                          precision    recall  f1-score   support
+
+         cancel transfer      1.000     1.000     1.000        39
+            card arrival      0.974     0.974     0.974        39
+card payment fee charged      1.000     1.000     1.000        46
+           exchange rate      1.000     0.967     0.983        30
+     lost or stolen card      0.958     0.958     0.958        24
+           top up failed      0.947     0.973     0.960        37
+
+                accuracy                          0.981       215
+               macro avg      0.980     0.979     0.979       215
+            weighted avg      0.982     0.981     0.981       215
